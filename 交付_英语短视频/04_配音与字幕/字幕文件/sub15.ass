@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans CJK SC,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,1,0,1,3.2,1.2,2,60,60,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.40,0:00:03.09,Default,,0,0,0,,{\fad(120,180)}{\fs54\c&H0000FFFF\b1}Hello everyone!\N{\fs40\c&H00FFFFFF\b1}大家好！
+Dialogue: 0,0:00:04.20,0:00:06.91,Default,,0,0,0,,{\fad(120,180)}{\fs54\c&H0000FFFF\b1}My name is Bunny.\N{\fs40\c&H00FFFFFF\b1}我叫 Bunny。
+Dialogue: 0,0:00:08.00,0:00:10.90,Default,,0,0,0,,{\fad(120,180)}{\fs54\c&H0000FFFF\b1}I'm three years old!\N{\fs40\c&H00FFFFFF\b1}我三岁啦！
+Dialogue: 0,0:00:11.95,0:00:14.54,Default,,0,0,0,,{\fad(120,180)}{\fs54\c&H0000FFFF\b1}Nice to meet you!\N{\fs40\c&H00FFFFFF\b1}很高兴认识你！
